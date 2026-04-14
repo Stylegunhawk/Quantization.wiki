@@ -8,6 +8,17 @@ Consise info  about encoder
 decoder - masked self attention layer 
 rest same --""--
 
+"""
+Self-Attention  → figures out WHICH tokens are relevant
+                  (mixing / routing information between tokens)
+
+FFN             → takes that mixed representation and
+                  TRANSFORMS it deeper — per token, independently
+
+FFN is like a "knowledge store" — it's where most of the
+world knowledge is believed to live in the model's weights
+
+"""
 This was my basic understanding - take no offense if somethings are misleading/ not true : - write a comment (if u can do in github wiki - i suppose )
 Have a nice day
  
